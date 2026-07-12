@@ -1,18 +1,38 @@
+sudo tee /var/www/html/index.html > /dev/null << 'EOF'
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
-  <meta charset="UTF-8">
-  <title>环境搭建验证</title>
-  <style>
-    body { font-family: sans-serif; text-align: center; margin-top: 100px; }
-    h1 { color: #4CAF50; }
-  </style>
+    <meta charset="UTF-8">
+    <title>李亚轩 - Web 部署实验</title>
+    <style>
+        body { font-family: -apple-system, sans-serif; max-width: 800px; margin: 50px auto; padding: 20px; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; min-height: 90vh; }
+        .card { background: rgba(255,255,255,0.15); padding: 40px; border-radius: 20px; backdrop-filter: blur(10px); }
+        h1 { font-size: 2.5em; margin-bottom: 10px; }
+        .info { margin-top: 30px; padding: 20px; background: rgba(0,0,0,0.2); border-radius: 10px; }
+        .tag { display: inline-block; background: rgba(255,255,255,0.2); padding: 5px 15px; border-radius: 20px; margin: 5px; }
+    </style>
 </head>
 <body>
-  <h1>Hello, Web开发环境！</h1>
-  <p>—— 李亚轩 软件开发工具实践作业</p>
-  <script>
-    document.body.innerHTML += `<p>当前时间：${new Date().toLocaleString()}</p>`;
-  </script>
+    <div class="card">
+        <h1>🚀 部署成功！</h1>
+        <p style="font-size: 1.2em;">杭州电子科技大学 · 软件开发工具实践</p>
+        <div class="info">
+            <p><strong>👤 学生：</strong>李亚轩</p>
+            <p><strong>🖥️ 服务器：</strong>Ubuntu 22.04 + Nginx</p>
+            <p><strong>📦 部署方式：</strong>Git + Nginx 静态部署</p>
+            <p><strong>🌐 访问路径：</strong>Windows 主机 → NAT 网络 → Ubuntu 虚拟机 → Nginx (端口 80)</p>
+        </div>
+        <div style="margin-top: 30px;">
+            <span class="tag">VSCode</span>
+            <span class="tag">Node.js</span>
+            <span class="tag">Git</span>
+            <span class="tag">GitHub</span>
+            <span class="tag">VMware</span>
+            <span class="tag">Ubuntu</span>
+            <span class="tag">Nginx</span>
+        </div>
+        <p style="margin-top: 30px; opacity: 0.8; font-size: 0.9em;">完整技术链路闭环 · 2026 短学期</p>
+    </div>
 </body>
 </html>
+EOF
